@@ -47,6 +47,7 @@
     {"id":{"name":"spr_mira","path":"sprites/spr_mira/spr_mira.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
     {"id":{"name":"spr_portal","path":"sprites/spr_portal/spr_portal.yy",},},
+    {"id":{"name":"testeee","path":"sprites/testeee/testeee.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
